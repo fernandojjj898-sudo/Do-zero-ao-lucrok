@@ -1,0 +1,38 @@
+*{
+    max-width: 1960;
+    max-height: 920;
+}
+h1{
+    text-align: center;
+    color: white;
+}
+body{
+    background-color: black;
+}
+strong {
+    color: rgb(52, 252, 52);
+}
+h2 {
+    color: white;
+    font-size: 30px;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+p{
+    color: white;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+li {
+    color: white;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+img {
+    margin-left:600px ;
+    margin-top: -400px;
+}
+a {
+    border: 90px;
+    background-color: rgb(50, 255, 50);
+    color: rgb(0, 0, 0);
+    font-size: 30px;
+    margin-bottom: 90px;
+}
